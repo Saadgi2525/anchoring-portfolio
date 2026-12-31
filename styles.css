@@ -51,7 +51,7 @@ h2 { font-size: clamp(2.85rem, 5.65vw, 6rem); line-height: .96; margin-top: .55r
 .reel-section { background: #ece8df; }
 .reel { background: #171715; }
 .reel video { aspect-ratio: 16 / 9; max-height: 42rem; object-fit: contain; }
-.reel-links { margin-top: 1rem; }
+.reel-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; margin-top: 1rem; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 1rem; }
 .gallery button { display: block; border: 0; padding: 0; width: 100%; background: var(--line); cursor: zoom-in; overflow: hidden; }
 .gallery img { aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--position, center); transition: transform .2s; }
@@ -92,6 +92,12 @@ dialog p { margin-top: .45rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
-.more-video { margin-top: 1.1rem; border-bottom: 1px solid var(--line); }
-.more-video summary { padding: .75rem 0; font-weight: 600; cursor: pointer; }
-.more-video video { width: min(100%, 54rem); aspect-ratio: 16 / 9; margin-bottom: 1.25rem; background: #171715; object-fit: contain; }
+.interaction-section { padding-top: clamp(3rem, 5vw, 5rem); padding-bottom: clamp(3rem, 5vw, 5rem); border-bottom: 1px solid var(--line); }
+.interaction-title { font-size: clamp(2.3rem, 4vw, 4.2rem); }
+.interaction-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.1rem; }
+.interaction-grid video { aspect-ratio: 16 / 9; object-fit: contain; background: #171715; }
+.interaction-grid figcaption { margin-top: .65rem; }
+.interaction-grid strong { color: var(--ink); font-size: 1rem; font-weight: 650; }
+@media (max-width: 620px) {
+  .interaction-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+}
