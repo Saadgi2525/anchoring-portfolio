@@ -44,7 +44,7 @@ h2 { font-size: clamp(2.85rem, 5.65vw, 6rem); line-height: .96; margin-top: .55r
 .details dt { font-size: .82rem; letter-spacing: .08em; }
 .details dd { font-size: .94rem; }
 .hero-photo { position: relative; min-height: 29rem; overflow: hidden; background: var(--dark); }
-.hero-photo img { position: absolute; height: 100%; object-fit: cover; object-position: var(--hero-position, center 48%); }
+.hero-photo img { position: absolute; height: 100%; object-fit: cover; object-position: center 40%; }
 .section { padding: clamp(3.5rem, 7vw, 7rem) max(5vw, 1.35rem); }
 .section-heading { display: flex; justify-content: space-between; gap: 1.2rem 3rem; align-items: flex-end; margin-bottom: 2rem; }
 .section-heading > p { max-width: 25rem; color: var(--secondary); }
@@ -84,7 +84,7 @@ dialog p { margin-top: .45rem; }
   .nav-contact { padding: .25rem .4rem; }
   .hero, .contact-inner { grid-template-columns: 1fr; }
   .hero-copy { padding-top: 2.85rem; gap: 1.6rem; }
-  .hero-photo { min-height: 0; aspect-ratio: 5 / 4; }
+  .hero-photo { min-height: 0; aspect-ratio: 1 / 1; }
   h1 { font-size: clamp(4.5rem, 17vw, 7rem); }
   .section-heading { flex-direction: column; align-items: flex-start; }
 }
@@ -100,4 +100,10 @@ dialog p { margin-top: .45rem; }
 .interaction-grid strong { color: var(--ink); font-size: 1rem; font-weight: 650; }
 @media (max-width: 620px) {
   .interaction-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+}
+
+.gallery-groups { display: grid; gap: clamp(1.9rem, 4vw, 3.5rem); }
+.gallery-group h3 { margin: 0 0 .85rem; font: 400 clamp(1.55rem, 3vw, 2.15rem)/1.18 var(--serif); }
+@media (min-width: 851px) {
+  .gallery-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
