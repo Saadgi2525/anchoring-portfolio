@@ -1,24 +1,41 @@
+const photoButtons = Array.from(document.querySelectorAll(".gallery button"));
 const viewer = document.querySelector("#photo-viewer");
 const viewerImage = viewer.querySelector("img");
-const viewerCaption = viewer.querySelector("p");
+const viewerCaption = document.querySelector("#photo-caption");
 const closePhoto = document.querySelector("#close-photo");
+let currentPhoto = 0;
 
-document.querySelectorAll(".gallery button").forEach((button) => {
+function showPhoto(index) {
+  currentPhoto = (index + photoButtons.length) % photoButtons.length;
+  const button = photoButtons[currentPhoto];
+  const image = button.querySelector("img");
+  viewerImage.src = image.currentSrc || image.src;
+  viewerImage.alt = image.alt;
+  viewerCaption.textContent = button.closest("figure").querySelector("figcaption").textContent;
+}
+
+photoButtons.forEach((button, index) => {
   button.addEventListener("click", () => {
-    const image = button.querySelector("img");
-    viewerImage.src = image.currentSrc || image.src;
-    viewerImage.alt = image.alt;
-    viewerCaption.textContent = button.closest("figure").querySelector("figcaption").textContent;
+    showPhoto(index);
     viewer.showModal();
+    closePhoto.focus();
   });
 });
 
 closePhoto.addEventListener("click", () => viewer.close());
+document.querySelector("#previous-photo").addEventListener("click", () => showPhoto(currentPhoto - 1));
+document.querySelector("#next-photo").addEventListener("click", () => showPhoto(currentPhoto + 1));
 viewer.addEventListener("click", (event) => {
   if (event.target === viewer) viewer.close();
 });
+viewer.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(currentPhoto + (event.key === "ArrowLeft" ? -1 : 1));
+  }
+});
 
-const portfolioVideos = Array.from(document.querySelectorAll("video"));
+const portfolioVideos = document.querySelectorAll("video");
 portfolioVideos.forEach((video) => {
   video.addEventListener("play", () => {
     portfolioVideos.forEach((otherVideo) => {
