@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "great-refresh-videos",
+      "title": "The Great Refresh",
+      "subtitle": "Year End Party 2026",
+      "clips": [
+        {
+          "label": "Saadgi asks the audience a question at The Great Refresh",
+          "poster": "/assets/refresh-audience-prompt.jpg",
+          "file": "/assets/refresh-audience-prompt.mp4"
+        },
+        {
+          "label": "Saadgi cues the next act at The Great Refresh",
+          "poster": "/assets/refresh-next-act.jpg",
+          "file": "/assets/refresh-next-act.mp4"
+        },
+        {
+          "label": "Saadgi addresses the room between performances at The Great Refresh",
+          "poster": "/assets/refresh-stage-transition.jpg",
+          "file": "/assets/refresh-stage-transition.mp4"
+        },
+        {
+          "label": "Saadgi speaks during the lucky draw at The Great Refresh",
+          "poster": "/assets/refresh-lucky-draw-remarks.jpg",
+          "file": "/assets/refresh-lucky-draw-remarks.mp4"
+        }
+      ]
+    },
+    {
+      "id": "year-end-party-2025-videos",
+      "title": "Bollywood Techies",
+      "subtitle": "Year End Party 2025",
+      "clips": [
+        {
+          "label": "Saadgi welcomes the audience at the 2025 year-end celebration",
+          "poster": "/assets/bollywood-welcoming-the-room.jpg",
+          "file": "/assets/bollywood-welcoming-the-room.mp4",
+          "featured": true,
+          "featuredTitle": "Welcoming the room"
+        },
+        {
+          "label": "Saadgi introduces a live performance at the 2025 year-end celebration",
+          "poster": "/assets/performance-introduction.jpg",
+          "file": "/assets/performance-introduction.mp4"
+        },
+        {
+          "label": "Saadgi introduces a dancer at the 2025 year-end celebration",
+          "poster": "/assets/bollywood-introducing-a-dancer.jpg",
+          "file": "/assets/bollywood-introducing-a-dancer.mp4"
+        },
+        {
+          "label": "Saadgi introduces a music group at the 2025 year-end celebration",
+          "poster": "/assets/bollywood-introducing-the-band.jpg",
+          "file": "/assets/bollywood-introducing-the-band.mp4"
+        }
+      ]
+    },
+    {
+      "id": "interactions",
+      "title": "More hosting clips",
+      "subtitle": "",
+      "clips": [
+        {
+          "label": "Holi celebration footage",
+          "poster": "/assets/holi-anchoring.jpg",
+          "file": "/assets/holi-anchoring.mp4"
+        },
+        {
+          "label": "Hosting the room",
+          "poster": "/assets/hosting-the-room.jpg",
+          "file": "/assets/hosting-the-room.mp4"
+        },
+        {
+          "label": "Onstage remarks",
+          "poster": "/assets/solo-microphone.jpg",
+          "file": "/assets/solo-microphone.mp4"
+        },
+        {
+          "label": "Onstage presentation",
+          "poster": "/assets/recognition-live.jpg",
+          "file": "/assets/recognition-live.mp4"
+        }
+      ]
+    }
+  ]
+}

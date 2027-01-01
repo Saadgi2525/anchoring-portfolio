@@ -3,6 +3,7 @@
   "compatibility_date": "2026-12-31",
   "workers_dev": true,
   "main": "video-assets.mjs",
+  "build": { "command": "node build.mjs" },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",

@@ -1,0 +1,80 @@
+media:
+  input: assets
+  output: /assets
+  rename: safe
+
+content:
+  - name: profile
+    label: Profile and bookings
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: role, label: Role, type: string, required: true }
+      - { name: intro, label: Introduction, type: text, required: true }
+      - { name: location, label: Location, type: string, required: true }
+      - { name: languages, label: Hosting languages, type: string, required: true }
+      - { name: portrait, label: Homepage portrait, type: image, required: true }
+      - { name: portraitAlt, label: Portrait description, type: string, required: true }
+      - { name: email, label: Booking email, type: string, required: true }
+      - { name: phone, label: Phone and WhatsApp including country code, type: string, required: true }
+      - { name: booking, label: Booking instructions, type: text, required: true }
+
+  - name: photos
+    label: Photo gallery
+    type: file
+    path: content/photos.json
+    format: json
+    fields:
+      - name: events
+        label: Event collections
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{fields.title}' }
+        fields:
+          - { name: title, label: Event title, type: string, required: true }
+          - { name: subtitle, label: Date or subtitle, type: string }
+          - { name: id, label: URL name (lowercase with hyphens), type: string, required: true }
+          - name: photos
+            label: Photos in display order
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: '{fields.alt}' }
+            fields:
+              - { name: file, label: Photo, type: image, required: true }
+              - { name: alt, label: Photo description, type: string, required: true }
+              - { name: framing, label: Vertical crop position (0 top to 100 bottom), type: number }
+
+  - name: videos
+    label: Video gallery
+    type: file
+    path: content/videos.json
+    format: json
+    fields:
+      - name: events
+        label: Event collections
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{fields.title}' }
+        fields:
+          - { name: title, label: Event title, type: string, required: true }
+          - { name: subtitle, label: Date or subtitle, type: string }
+          - { name: id, label: URL name (lowercase with hyphens), type: string, required: true }
+          - name: clips
+            label: Clips in display order
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: '{fields.label}' }
+            fields:
+              - { name: label, label: Clip description, type: string, required: true }
+              - name: file
+                label: MP4 clip
+                type: file
+                required: true
+                options:
+                  extensions: [mp4]
+                  maxsize: 25000000
+              - { name: poster, label: Cover image, type: image }
+              - { name: featured, label: Feature on the homepage, type: boolean }
+              - { name: featuredTitle, label: Homepage title if featured, type: string }

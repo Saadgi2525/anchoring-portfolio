@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "great-refresh-photos",
+      "title": "The Great Refresh",
+      "subtitle": "Year End Party 2026",
+      "photos": [
+        {
+          "file": "/assets/refresh-cohosts.jpg",
+          "alt": "Saadgi gestures with her cue cards as she speaks alongside her co-host."
+        },
+        {
+          "file": "/assets/refresh-live-draw.jpg",
+          "alt": "Saadgi reads from her cue cards beside the draw bowl and guests on stage."
+        },
+        {
+          "file": "/assets/refresh-guest-exchange.jpg",
+          "alt": "Saadgi speaks into a microphone as her co-host and guests smile."
+        },
+        {
+          "file": "/assets/refresh-stage-remarks.jpg",
+          "alt": "Saadgi addresses the room in a red dress, with her co-host beside her."
+        },
+        {
+          "file": "/assets/refresh-stage-wide.jpg",
+          "alt": "Saadgi and her co-host stand under the 2026 year-end celebration backdrop."
+        }
+      ]
+    },
+    {
+      "id": "year-end-party-2025",
+      "title": "Year End Party 2025",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/year-end-2025-cohost-portrait.jpg",
+          "alt": "Saadgi and her co-host pose with microphones in front of the Bollywood Techies backdrop.",
+          "framing": 29
+        },
+        {
+          "file": "/assets/year-end-2025-on-the-microphone.jpg",
+          "alt": "Saadgi hosts in a dark saree on the red-lit stage."
+        },
+        {
+          "file": "/assets/year-end-2025-guest-interviews.jpg",
+          "alt": "Saadgi and her co-host hold microphones out to two guests in front of the stage."
+        },
+        {
+          "file": "/assets/year-end-2025-stage-candid.jpg",
+          "alt": "Saadgi smiles towards her co-host as they cross the stage under green spotlights.",
+          "framing": 62
+        },
+        {
+          "file": "/assets/year-end-2025-stage-remarks.jpg",
+          "alt": "Saadgi speaks into a handheld microphone with her phone raised beside her.",
+          "framing": 25
+        },
+        {
+          "file": "/assets/year-end-2025-onstage-step.jpg",
+          "alt": "Saadgi takes a step across the red stage while addressing the audience.",
+          "framing": 25
+        },
+        {
+          "file": "/assets/year-end-2025-preshow-preparation.jpg",
+          "alt": "Saadgi and her co-host review notes together in the seating area."
+        },
+        {
+          "file": "/assets/year-end-2025-preshow-notes.jpg",
+          "alt": "Saadgi marks a page of notes as her co-host looks on before the show."
+        }
+      ]
+    },
+    {
+      "id": "kickoff-photos",
+      "title": "Company kickoff",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/kickoff-microphone.jpg",
+          "alt": "Saadgi holding a microphone on the company kickoff stage"
+        },
+        {
+          "file": "/assets/kickoff-room.jpg",
+          "alt": "Saadgi onstage in front of a seated company audience"
+        },
+        {
+          "file": "/assets/kickoff-stage-view.jpg",
+          "alt": "A view from the audience as Saadgi speaks beside the presentation screen"
+        },
+        {
+          "file": "/assets/kickoff-portrait.jpg",
+          "alt": "A full-length portrait of Saadgi in front of the company kickoff screen"
+        }
+      ]
+    },
+    {
+      "id": "awards-photos",
+      "title": "Awards and recognition",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/awards-handshake.jpg",
+          "alt": "An award recipient shakes hands onstage as Saadgi holds a microphone nearby"
+        },
+        {
+          "file": "/assets/awards-cohosting.jpg",
+          "alt": "Two hosts with microphones at the Entrata Premier League event"
+        },
+        {
+          "file": "/assets/awards-stage-view.jpg",
+          "alt": "Saadgi and a co-host delivering remarks beside the Entrata Premier League screen"
+        }
+      ]
+    },
+    {
+      "id": "holi-photos",
+      "title": "Holi celebration",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/holi-stage.jpg",
+          "alt": "Saadgi speaking into a microphone in front of the Holi display."
+        },
+        {
+          "file": "/assets/holi-room.jpg",
+          "alt": "Saadgi onstage in front of a seated audience at the Holi celebration."
+        },
+        {
+          "file": "/assets/holi-guests.jpg",
+          "alt": "Guests seated in the event room during the Holi programme."
+        }
+      ]
+    },
+    {
+      "id": "team-photos",
+      "title": "Team gathering",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/team-hosts.jpg",
+          "alt": "Two hosts greet the audience from the front of the room"
+        },
+        {
+          "file": "/assets/team-side-view.jpg",
+          "alt": "Side view of the team audience watching two hosts"
+        },
+        {
+          "file": "/assets/team-room.jpg",
+          "alt": "From the back of the room, a seated audience looks toward the presenters"
+        }
+      ]
+    },
+    {
+      "id": "mens-day-photos",
+      "title": "International Men’s Day",
+      "subtitle": "",
+      "photos": [
+        {
+          "file": "/assets/mens-day-stage.jpg",
+          "alt": "Saadgi and participants on the Entrata stage in front of a seated audience."
+        },
+        {
+          "file": "/assets/mens-day-hosts.jpg",
+          "alt": "Saadgi and her co-host face the guests in the company event space."
+        },
+        {
+          "file": "/assets/mens-day-audience.jpg",
+          "alt": "Two co-hosts stand at the front of a full room at Entrata."
+        }
+      ]
+    }
+  ]
+}

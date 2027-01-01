@@ -2,6 +2,7 @@ const photoButtons = Array.from(document.querySelectorAll(".gallery button"));
 const viewer = document.querySelector("#photo-viewer");
 const viewerImage = viewer.querySelector("img");
 const viewerCaption = document.querySelector("#photo-caption");
+const photoPosition = document.querySelector("#photo-position");
 const closePhoto = document.querySelector("#close-photo");
 let currentPhoto = 0;
 
@@ -11,7 +12,9 @@ function showPhoto(index) {
   const image = button.querySelector("img");
   viewerImage.src = image.currentSrc || image.src;
   viewerImage.alt = image.alt;
-  viewerCaption.textContent = image.alt;
+  const position = `${currentPhoto + 1} of ${photoButtons.length}`;
+  photoPosition.textContent = position;
+  viewerCaption.textContent = `${position}. ${image.alt}`;
 }
 
 photoButtons.forEach((button, index) => {
