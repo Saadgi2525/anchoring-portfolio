@@ -67,6 +67,7 @@ h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: 1; letter-spacing: -.04
 .section { padding-block: clamp(2.75rem, 6vw, 5rem); border-top: 1px solid var(--line); }
 .section-heading { display: grid; gap: .5rem; margin-bottom: clamp(1.35rem, 3vw, 2rem); }
 .section-heading > p { max-width: 38rem; color: var(--secondary); }
+.video-event { margin-bottom: clamp(1.6rem, 4vw, 3rem); }
 .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
 .work-section { max-width: calc(2 * var(--portrait-width) + var(--photo-gap) + 2 * var(--gutter)); }
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, var(--portrait-width))); gap: var(--photo-gap); }
