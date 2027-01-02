@@ -78,6 +78,7 @@ for (const event of [...photoEvents, ...videoEvents]) {
 }
 const html = readFileSync('template.html', 'utf8')
   .replace(/\{\{(\w+)\}\}/g, (_, key) => {
+    if (key === 'holiTitle') return escape(photoEvents.find(({ id }) => id === 'holi-photos')?.title ?? 'Holi celebration');
     if (key === 'portrait') return media(profile.portrait);
     if (key === 'instagram') {
       const url = new URL(profile.instagram);

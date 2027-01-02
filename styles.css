@@ -71,10 +71,8 @@ h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: 1; letter-spacing: -.04
 .section { padding-block: clamp(2.75rem, 6vw, 5rem); border-top: 1px solid var(--line); }
 .section-heading { display: grid; gap: .5rem; margin-bottom: clamp(1.35rem, 3vw, 2rem); }
 .section-heading h2 { color: var(--dark); }
-.section-heading::after { content: ""; width: 3.2rem; height: 2px; margin-top: .45rem; background: var(--accent); }
 .featured { background: var(--mist); border: 0; border-radius: 1.2rem; }
 .featured-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: .85rem 1.25rem; flex-wrap: wrap; }
-.featured-heading::after { display: none; }
 .text-link { color: var(--accent); font-weight: 650; }
 .text-link span { margin-inline-start: .25rem; }
 .featured-grid { display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); align-items: stretch; gap: clamp(.8rem, 2vw, 1.5rem); }
