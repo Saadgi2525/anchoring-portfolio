@@ -21,10 +21,16 @@ function media(file) {
 function video(clip) {
   const source = media(clip.file);
   const poster = clip.poster ? ` poster="${media(clip.poster)}"` : '';
-  return `<video width="1280" height="720" controls playsinline preload="none"${poster} aria-label="${escape(clip.label)}">
-      <source src="${source}" type="video/mp4">
-      <a href="${source}">Open video</a>
-    </video>`;
+  const label = escape(clip.label);
+  return `<div class="video-player">
+      <video width="1280" height="720" playsinline preload="none"${poster} aria-label="${label}">
+        <source src="${source}" type="video/mp4">
+      </video>
+      <button class="video-play" type="button" aria-label="Play: ${label}" hidden>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5v15l12-7.5z" fill="currentColor"/></svg>
+      </button>
+      <noscript><a class="video-fallback" href="${source}">Open video</a></noscript>
+    </div>`;
 }
 
 function eventLinks(events, label) {
@@ -73,7 +79,14 @@ for (const event of [...photoEvents, ...videoEvents]) {
 const html = readFileSync('template.html', 'utf8')
   .replace(/\{\{(\w+)\}\}/g, (_, key) => {
     if (key === 'portrait') return media(profile.portrait);
-    if (key === 'phoneDigits') return profile.phone.replace(/\D/g, '');
+    if (key === 'instagram') {
+      const url = new URL(profile.instagram);
+      if (url.protocol !== 'https:' || !['www.instagram.com', 'instagram.com'].includes(url.hostname) ||
+          url.username || url.password || url.port || !/^\/[\w.]+\/?$/.test(url.pathname)) {
+        throw new Error('The Instagram profile must be an HTTPS link to a profile.');
+      }
+      return escape(url.origin + url.pathname);
+    }
     return escape(profile[key]);
   })
   .replace('<!-- featured-video -->', () => featured)

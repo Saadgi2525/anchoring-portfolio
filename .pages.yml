@@ -18,7 +18,7 @@ content:
       - { name: portrait, label: Homepage portrait, type: image, required: true }
       - { name: portraitAlt, label: Portrait description, type: string, required: true }
       - { name: email, label: Booking email, type: string, required: true }
-      - { name: phone, label: Phone and WhatsApp including country code, type: string, required: true }
+      - { name: instagram, label: Instagram profile URL, type: string, required: true }
       - { name: booking, label: Booking instructions, type: text, required: true }
 
   - name: photos

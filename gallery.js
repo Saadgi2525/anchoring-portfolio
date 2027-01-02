@@ -38,9 +38,24 @@ viewer.addEventListener("keydown", (event) => {
   }
 });
 
-const portfolioVideos = document.querySelectorAll("video");
+const portfolioVideos = document.querySelectorAll(".video-player video");
 portfolioVideos.forEach((video) => {
+  const playButton = video.parentElement.querySelector(".video-play");
+  playButton.hidden = false;
+
+  function showControls() {
+    const hadFocus = document.activeElement === playButton;
+    video.controls = true;
+    playButton.hidden = true;
+    if (hadFocus) video.focus({ preventScroll: true });
+  }
+
+  playButton.addEventListener("click", () => {
+    video.play().catch(showControls);
+  });
+
   video.addEventListener("play", () => {
+    showControls();
     portfolioVideos.forEach((otherVideo) => {
       if (otherVideo !== video) otherVideo.pause();
     });
