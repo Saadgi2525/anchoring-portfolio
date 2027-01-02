@@ -1,9 +1,9 @@
 {
   "events": [
     {
-      "id": "great-refresh-photos",
       "title": "The Great Refresh",
       "subtitle": "Year End Party 2026",
+      "id": "great-refresh-photos",
       "photos": [
         {
           "file": "/assets/refresh-cohosts.jpg",
@@ -28,9 +28,8 @@
       ]
     },
     {
-      "id": "year-end-party-2025",
       "title": "Year End Party 2025",
-      "subtitle": "",
+      "id": "year-end-party-2025",
       "photos": [
         {
           "file": "/assets/year-end-2025-cohost-portrait.jpg",
@@ -71,9 +70,8 @@
       ]
     },
     {
-      "id": "kickoff-photos",
       "title": "Company kickoff",
-      "subtitle": "",
+      "id": "kickoff-photos",
       "photos": [
         {
           "file": "/assets/kickoff-microphone.jpg",
@@ -94,9 +92,8 @@
       ]
     },
     {
-      "id": "awards-photos",
       "title": "Awards and recognition",
-      "subtitle": "",
+      "id": "awards-photos",
       "photos": [
         {
           "file": "/assets/awards-handshake.jpg",
@@ -113,9 +110,8 @@
       ]
     },
     {
+      "title": "Holliiiii celebration",
       "id": "holi-photos",
-      "title": "Holi celebration",
-      "subtitle": "",
       "photos": [
         {
           "file": "/assets/holi-stage.jpg",
@@ -132,9 +128,8 @@
       ]
     },
     {
-      "id": "team-photos",
       "title": "Team gathering",
-      "subtitle": "",
+      "id": "team-photos",
       "photos": [
         {
           "file": "/assets/team-hosts.jpg",
@@ -151,9 +146,8 @@
       ]
     },
     {
-      "id": "mens-day-photos",
       "title": "International Men’s Day",
-      "subtitle": "",
+      "id": "mens-day-photos",
       "photos": [
         {
           "file": "/assets/mens-day-stage.jpg",
